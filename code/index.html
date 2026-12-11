@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Roster Ledger — NCAA Women's Basketball Portal Shift</title>
+    <meta
+      name="description"
+      content="Interactive ledger of {{n_teams_2026}} NCAA Division I women's basketball rosters (2020–26): transfer flows, scoring exchange rate, roster balance sheets, and clutch shots."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="canonical" href="https://gencurtis.github.io/idata/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="The Roster Ledger — NCAA Women's Basketball Portal Shift" />
+    <meta
+      property="og:description"
+      content="Every game has 200 player-minutes. Across {{n_teams_2026}} Division I women's basketball programs (2019–20 to 2025–26), see how the transfer portal reshaped rosters, scoring rates, and clutch shots."
+    />
+    <meta property="og:url" content="https://gencurtis.github.io/idata/" />
+    <meta property="og:image" content="https://gencurtis.github.io/idata/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Roster Ledger — NCAA Women's Basketball Portal Shift" />
+    <meta
+      name="twitter:description"
+      content="How the transfer portal reshaped all 200 player-minutes across {{n_teams_2026}} Division I women's basketball teams (2020–26)."
+    />
+    <meta name="twitter:image" content="https://gencurtis.github.io/idata/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "The Roster Ledger: Returners Fell Below Half the Minutes in NCAA Women's Basketball",
+        "description": "Interactive data essay analyzing {{player_seasons_2017_2026}} player-seasons across {{d1_games_2017_2026}} completed Division I women's basketball games ({{n_teams_2026}} programs, 2019-20 to 2025-26) and {{total_clean_fga}} play-by-play shots.",
+        "author": {
+          "@type": "Person",
+          "name": "{{author_display}}",
+          "url": "{{author_url}}",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Purdue University"
+          }
+        },
+        "url": "https://gencurtis.github.io/idata/",
+        "image": "https://gencurtis.github.io/idata/og-image.png",
+        "about": {
+          "@type": "Dataset",
+          "name": "NCAA Division I Women's Basketball Roster Ledger (2017-2026)",
+          "description": "Game-level box scores and play-by-play data sourced from wehoop / ESPN covering {{n_teams_2026}} Division I programs."
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main style="max-width:780px;margin:40px auto;padding:0 20px;font-family:system-ui,-apple-system,sans-serif;color:#191919;line-height:1.6">
+        <p style="font-size:13px;font-weight:600;color:#826433;margin:0 0 8px">
+          NCAA Division I Women&apos;s Basketball · 2019–20 to 2025–26
+        </p>
+        <h1 style="font-size:2.4rem;line-height:1.05;margin:0 0 14px">
+          Returners fell below half the minutes
+        </h1>
+        <p>
+          Every basketball game distributes 200 player-minutes (5 players &times; 40 minutes). In 2019–20, returning
+          players accounted for {{ret_2020_pct}} of all Division I women&apos;s basketball minutes ({{planks_2020}} of 200 minutes). By
+          2025–26, returning minutes fell to {{ret_2026_pct}} ({{planks_2026}} of 200 minutes) across {{n_teams_2026}} programs, with {{under_half_2026}} teams under 50%
+          and {{sankey_total_players}} first-year transfers joining new teams.
+        </p>
+        <p>
+          Key findings: mid-major regulars who move up to Power conferences retain {{mid_to_power_ratio}}&times; of their scoring rate
+          (a {{scoring_tax_pct}} scoring tax). At the Power level, losing a proven starter to the portal hurts {{pow_dep_arr_ratio}}&times; as
+          much as signing a transfer helps, and {{pow_dep_grad_pct}} more than graduation or other exits. Enable JavaScript to explore
+          all {{n_teams_2026}} schools, interactive 200-minute courts, transfer flows, and {{total_clutch5_fga}} clutch shots.
+        </p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

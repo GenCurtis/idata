@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/analysis/
+!/code/
+!/experiments/
+!/requirements.txt
+
+/analysis/roster_ledger/ledger_core_pretty.json
+/analysis/roster_ledger/provenance.json
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]

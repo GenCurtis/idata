@@ -1,0 +1,73 @@
+{
+  "surfaces": {
+    "ground": "#FFFFFF",
+    "tint": "#F7F7F5",
+    "tintStrong": "#EFEFE9",
+    "rule": "#E4E4E0",
+    "ruleStrong": "#191919",
+    "ink": "#191919",
+    "inkMuted": "#555555",
+    "inkSubtle": "#636363",
+    "uiBorder": "#888882",
+    "accent": "#826433"
+  },
+  "dataPalette": {
+    "meta": "System 1 (Roster Origin: 2 color families x 2 luminance steps) strictly decoupled from System 2 (Directional Gain/Loss & Portal Flow). Verified WCAG AA/AAA & CVD-safe.",
+    "homegrown": {
+      "hex": "#1B3B6F",
+      "family": "Continuity (Deep Navy)",
+      "label": "Homegrown Returners",
+      "short": "Homegrown"
+    },
+    "retained": {
+      "hex": "#6497C9",
+      "family": "Continuity (Sky Blue)",
+      "label": "Returning Transfers",
+      "short": "Returning Transfer",
+      "cvdPattern": "diagonal-sky"
+    },
+    "firstYr": {
+      "hex": "#C87A14",
+      "family": "Newcomers (Portal Amber)",
+      "label": "First-Year Transfers",
+      "short": "1st-Yr Transfer"
+    },
+    "newD1": {
+      "hex": "#CFC8BB",
+      "family": "Newcomers (Warm Stone)",
+      "label": "Freshmen & D-I Newcomers",
+      "short": "Freshman / New",
+      "cvdPattern": "dots-stone"
+    },
+    "system2Default": {
+      "positive": "#18794E",
+      "negative": "#A61B2B",
+      "negativeStroke": "#7F1421",
+      "gradBar": "#B85A66",
+      "gradTxt": "#8A333F",
+      "inFill": "#BBE3CE",
+      "outFill": "#ECC4C9"
+    },
+    "system2Colorblind": {
+      "positive": "#0A7565",
+      "negative": "#7A238A",
+      "negativeStroke": "#5B1869",
+      "gradBar": "#9B62A6",
+      "gradTxt": "#6E3F76",
+      "inFill": "#B2DFD7",
+      "outFill": "#D8BCE0"
+    },
+    "purdueAgedGold": "#826433"
+  },
+  "typography": {
+    "display": "'Barlow Condensed', 'Arial Narrow', -apple-system, sans-serif",
+    "prose": "'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "sans": "'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "mono": "ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace"
+  },
+  "layout": {
+    "wideMaxPx": 1140,
+    "storyMaxPx": 860,
+    "proseMaxPx": 720
+  }
+}

@@ -1,0 +1,23 @@
+# The Roster Ledger — NCAA Division I Women's Basketball (2019–20 to 2025–26)
+
+> Interactive data essay tracking how the NCAA transfer portal reshaped all 200 player-minutes per game across {{n_teams_2026}} Division I women's basketball programs.
+
+- Live site: https://gencurtis.github.io/idata/
+- Author: [{{author_display}}]({{author_url}}) (Purdue University, 2027 Boiler Up, Hammer Data Challenge & BTAA Data Viz Championship)
+- Primary data source: wehoop / ESPN Division I women's basketball box scores (2017–2026, {{player_seasons_2017_2026}} player-seasons across {{d1_games_2017_2026}} completed D-I games) and 2025–26 play-by-play ({{total_clean_fga}} clean field-goal attempts; {{t27_excluded_games}} score-swapped games excluded).
+
+## Verified Headline Findings (2025–26)
+
+- **Returning minutes crossed below 50%**: Division I returning minute share fell from {{ret_2020_pct}} in 2019–20 ({{planks_2020}} of 200 min) to **{{ret_2026_pct}}** in 2025–26 ({{planks_2026}} of 200 min), with {{under_half_2026}} of {{n_teams_2026}} teams below 50% returning minutes.
+- **Post-2021 mid-major retention shock**: Before the April 2021 immediate-eligibility rule, {{pre2021_stayed_pct}} of top-10% mid-major regulars who returned to D-I stayed at the same school; by 2025–26, retention dropped to **{{last_fate_stayed_pct}}** ({{last_fate_up_pct}} moved up to Power conferences, {{last_fate_lat_pct}} moved to other mid-majors).
+- **2025–26 transfer volume**: **{{sankey_total_players}}** Division I players played for a new school in 2025–26 ({{flow_m2m_players}} Mid-to-Mid, {{flow_p2p_players}} Power-to-Power, {{flow_m2p_players}} Mid-to-Power, {{flow_p2m_players}} Power-to-Mid).
+- **Scoring exchange rate (2022–26, n = {{scatter_n}} transfers with 300+ min in both seasons)**: Mid-major regulars moving up to Power leagues averaged **{{mid_to_power_ratio}}x** of their prior scoring rate (a {{scoring_tax_pct}} scoring tax), while Power reserves moving down averaged **{{power_to_mid_ratio}}x** (+{{down_boost_pct}}).
+- **Asymmetric roster balance sheet (2022–26 disjoint OLS, n = {{ols_n_team_seasons}} team-seasons, {{ols_clamped_rows}} clamped rows)**: In Power conferences (n = {{pow_ols_n}}, R² = {{pow_ols_r2_pct}}), losing one All-Conference starter equivalent to the portal hurt **{{pow_dep_arr_ratio}}x** as much as signing one transfer helped (−{{pow_dep_pts}} vs. +{{pow_arr_pts}} pts/g; HC1 Wald p = {{pow_dep_arr_wald_p}}) and hurt **{{pow_dep_grad_pct}} more** than graduation/other exits (−{{pow_dep_pts}} vs. −{{pow_grad_pts}} pts/g; HC1 Wald p = {{pow_dep_grad_wald_p}}). Mid-majors (n = {{mid_ols_n}}, R² = {{mid_ols_r2_pct}}) replaced portal departures nearly 1-for-1 (−{{mid_dep_pts}} vs. +{{mid_arr_pts}} pts/g).
+- **Buy & Keep championship formula**: AP Top 25 contenders get {{ap25_ever_tr_pct}} of minutes from transfers (matching unranked Power teams at {{other_pow_ever_tr_pct}}) but lead every tier in returning transfers ({{ap25_ret_t_pct}}) and play the fewest freshmen/newcomers ({{ap25_new_d1_pct}}).
+- **Clutch time (final 5 minutes, score within 5 points, 2025–26)**: Across {{total_clutch5_fga}} clutch field-goal attempts, AP Top 25 freshmen drop to {{ap25_new_clutch5_pct}} of clutch shots while Other Power transfers take {{other_pow_tr_clutch5_pct}}.
+
+## Machine-Readable Datasets
+
+- `./data/ledger_core.json`: Aggregated season trends, 3-stage Sankey flows, scoring exchange scatter, disjoint OLS estimates, conference talent balance, and clutch shot splits.
+- `./data/teams_2026.json`: All {{n_teams_2026}} Division I team records, 200-minute court planks, AP ranks, margins, and 2019–2026 historical shares.
+- `./data/rosters_2026.json`: Player-level returning, incoming transfer, and outgoing transfer rosters for all {{n_teams_2026}} Division I programs.
